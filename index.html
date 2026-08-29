@@ -1,0 +1,72 @@
+<html>
+    <head>
+        <title>
+            Day Diary
+        </title>
+        <style>
+            .row{
+                width: 500px;
+                margin: 10px auto 10px auto ;
+            }
+            .image-container{
+                display: table-cell;
+                vertical-align: middle;
+                padding: 20px;
+            }
+        </style>
+
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/buzz/1.2.1/buzz.min.js"></script>
+    </head>
+    <body>
+        <!-- // To change background colour //
+        <body style="background-color: rgba(248, 233, 255, 0.752);"></body>
+        -->
+        
+        <style>
+            body {
+                background-image: url('img/webbackground3@2x.png');
+            }
+        </style>
+
+        <div class="row">
+            <div class="image-container"><img id="img1" src="img/camera_beforeclick@2x.png" onmousedown="this.src='img/camera_icon@2x.png';" onmouseup="this.src='img/camera_beforeclick@2x.png';" height="300" width="300"/></div>
+            <div class="image-container"><img id="img2" src="img/emotions_beforeclick@2x.png" onmousedown="this.src='img/emotions_icon@2x.png';" onmouseup="this.src='img/emotions_beforeclick@2x.png';" height="300" width="300"/></div>
+            <div class="image-container"><img id="img3" src="img/movies_beforeclick@2x.png" onmousedown="this.src='img/movies_icon@2x.png';" onmouseup="this.src='img/movies_beforeclick@2x.png';" height="300" width="300"/></div>
+        </div>
+
+        <div class="row">
+            <div class="image-container"><img id="img4" src="img/place_beforeclick@2x.png" onmousedown="this.src='img/place_icon@2x.png';" onmouseup="this.src='img/place_beforeclick@2x.png';" height="300" width="300"/></div>
+            <div class="image-container"><img id="img5" src="img/games_beforeclick@2x.png" onmousedown="this.src='img/games_icon@2x.png';" onmouseup="this.src='img/games_beforeclick@2x.png';" height="300" width="300"/></div>
+            <div class="image-container"><img id="img6" src="img/lifeevents_beforeclick@2x.png" onmousedown="this.src='img/lifeevents_icon@2x.png';" onmouseup="this.src='img/lifeevents_beforeclick@2x.png';" height="300" width="300"/></div>
+        </div>
+
+        <div class="row">
+            <div class="image-container"><img id="img7" src="img/music_beforeclick@2x.png" onmousedown="this.src='img/music_icon@2x.png';" onmouseup="this.src='img/music_beforeclick@2x.png';" height="300" width="300"/></div>
+            <div class="image-container"><img id="img8" src="img/weather_beforeclick@2x.png" onmousedown="this.src='img/weather_icon@2x.png';" onmouseup="this.src='img/weather_beforeclick@2x.png';" height="300" width="300"/></div>
+            <div class="image-container"><img id="img9" src="img/books_beforeclick@2x.png" onmousedown="this.src='img/books_icon@2x.png';" onmouseup="this.src='img/books_beforeclick@2x.png';" height="300" width="300"/></div>
+        </div>
+
+        <script>
+            var sound1 = new buzz.sound("sound/kyles_camera_toy.mp3");
+            var sound2 = new buzz.sound("sound/sound3_jerry.berumen.mp3");
+            var sound3 = new buzz.sound("sound/geoff_bremner_audio_filmcamera_film_reel_mkh416.mp3");
+            var sound4 = new buzz.sound("sound/timkahn_bleep.mp3");
+            var sound5 = new buzz.sound("sound/ienba_ui_buttons.mp3");
+            var sound6 = new buzz.sound("sound/sergequadrado_announcement_sound_2.mp3");
+            var sound7 = new buzz.sound("sound/jmarti_oficial_guitar_tone_c7_3.mp3");
+            var sound8 = new buzz.sound("sound/foolboymedia_piano_notification_1.mp3");
+            var sound9 = new buzz.sound("sound/inspectorj_book.mp3");
+
+            window.onload = function() {
+                document.getElementById('img1').addEventListener('click', function () {sound1.play(); });
+                document.getElementById('img2').addEventListener('click', function () {sound2.play(); });
+                document.getElementById('img3').addEventListener('click', function () {sound3.play(); });
+                document.getElementById('img4').addEventListener('click', function () {sound4.play(); });
+                document.getElementById('img5').addEventListener('click', function () {sound5.play(); });
+                document.getElementById('img6').addEventListener('click', function () {sound6.play(); });
+                document.getElementById('img7').addEventListener('click', function () {sound7.play(); });
+                document.getElementById('img8').addEventListener('click', function () {sound8.play(); });
+                document.getElementById('img9').addEventListener('click', function () {sound9.play(); });
+            }
+        </script>
+    </body>
